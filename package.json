@@ -1,0 +1,6 @@
+{
+  "name": "lib-kit58",
+  "version": "1.2.8",
+  "private": true,
+  "scripts": {"start": "node ."}
+}
